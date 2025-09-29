@@ -1,4 +1,4 @@
-package com.enamnotes.enamapppartsix;
+package com.enamnotes.enamapppartseven;
 
 import android.app.DatePickerDialog;
 import android.content.Intent;
@@ -87,6 +87,8 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
+
+       // Back Button code
         backBtn.setOnClickListener(View ->{
             startActivity(new Intent(this, ParticipantActivity.class));
 

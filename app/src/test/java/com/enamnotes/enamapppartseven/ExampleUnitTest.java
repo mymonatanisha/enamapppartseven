@@ -1,4 +1,4 @@
-package com.enamnotes.enamapppartsix;
+package com.enamnotes.enamapppartseven;
 
 import org.junit.Test;
 

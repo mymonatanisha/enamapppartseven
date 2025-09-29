@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Enamapppartsix"
+rootProject.name = "Enamapppartseven"
 include ':app'

@@ -10,7 +10,7 @@
         android:id="@+id/tv_list"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Participant Data Management - Home"
+        android:text="Participant Data Management-Home"
         android:textColor="@color/black"
         android:textSize="20sp"
         android:textStyle="bold"
@@ -18,6 +18,19 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="60dp" />
+
+    <TextView
+        android:id="@+id/tv_list2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="292dp"
+        android:text="Welcome"
+        android:textColor="@color/black"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
     <Button
         android:id="@+id/idBtnAddNewParticipant"

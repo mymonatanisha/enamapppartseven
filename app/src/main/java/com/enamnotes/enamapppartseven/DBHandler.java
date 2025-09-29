@@ -1,4 +1,4 @@
-package com.enamnotes.enamapppartsix;
+package com.enamnotes.enamapppartseven;
 
 import android.content.ContentValues;
 import android.content.Context;

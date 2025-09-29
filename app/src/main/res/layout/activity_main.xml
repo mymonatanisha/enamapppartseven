@@ -10,7 +10,7 @@
     android:layout_marginEnd="20dp"
     android:layout_marginBottom="20dp"
     android:orientation="vertical"
-    tools:context="Enamapppartsix.MainActivity">
+    tools:context="Enamapppartseven.MainActivity">
     <Button
         android:id="@+id/idBackBtn"
         android:layout_width="100dp"
